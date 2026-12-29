@@ -2,7 +2,6 @@ from abc import ABC, abstractmethod
 import logging
 from textwrap import wrap
 import threading
-from tokenize import StopTokenizing
 from typing import Any, Callable, Generic, Type, TypeVar
 from venv import logger
 
